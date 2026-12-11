@@ -22,7 +22,6 @@ export default function Footer() {
               <li><Link href="/financing" className="hover:text-white transition-colors">Financing</Link></li>
               <li><Link href="#" className="hover:text-white transition-colors">ShipFast</Link></li>
               <li><Link href="#" className="hover:text-white transition-colors">Vani AI</Link></li>
-              <li><Link href="#" className="hover:text-white transition-colors">Insights</Link></li>
             </ul>
           </div>
           <div>
